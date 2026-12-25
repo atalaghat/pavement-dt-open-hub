@@ -1,0 +1,102 @@
+cff-version: 1.2.0
+message: "If you use this reporting checklist or reference hub in your research, please cite the repository and the primary Digital Twin papers listed under preferred-citation/references."
+title: "Pavement Digital Twins, AI Metrology & Open Reporting Hub"
+type: software
+version: "1.0.0"
+date-released: "2026-12-25"
+license: "CC-BY-4.0"
+url: "https://atalaghat.github.io/papers/"
+authors:
+  - family-names: "Talaghat"
+    given-names: "Mohammad Amin"
+    orcid: "https://orcid.org/0000-0002-1245-4689"
+    affiliation: "University of Oulu (DigiPave) / Amirkabir University of Technology"
+keywords:
+  - "digital twins"
+  - "pavement engineering"
+  - "pavement management system"
+  - "crack segmentation"
+  - "BIM"
+  - "IFC"
+  - "structural health monitoring"
+preferred-citation:
+  type: article
+  title: "An implemented AI-driven digital twin architecture for proactive pavement maintenance in Finland"
+  authors:
+    - family-names: "Talaghat"
+      given-names: "Mohammad Amin"
+      orcid: "https://orcid.org/0000-0002-1245-4689"
+    - family-names: "Golroo"
+      given-names: "Amir"
+    - family-names: "Shahhosseini"
+      given-names: "Vahid"
+    - family-names: "Rasti"
+      given-names: "Mehdi"
+  journal: "Scientific Reports"
+  year: 2026
+  volume: 16
+  doi: "10.1038/s41598-026-46719-z"
+references:
+  - type: article
+    title: "Digital twin technology for road pavement"
+    authors:
+      - family-names: "Talaghat"
+        given-names: "Mohammad Amin"
+      - family-names: "Golroo"
+        given-names: "Amir"
+      - family-names: "Kharbouch"
+        given-names: "Abdelhak"
+      - family-names: "Rasti"
+        given-names: "Mehdi"
+      - family-names: "Heikkila"
+        given-names: "Rauno"
+      - family-names: "Jurva"
+        given-names: "Risto"
+    journal: "Automation in Construction"
+    year: 2024
+    volume: 168
+    doi: "10.1016/j.autcon.2024.105826"
+  - type: article
+    title: "Road Pavement Digital Twin: A Blueprint with a Case Study"
+    authors:
+      - family-names: "Talaghat"
+        given-names: "Mohammad Amin"
+      - family-names: "Golroo"
+        given-names: "Amir"
+      - family-names: "Rasti"
+        given-names: "Mehdi"
+      - family-names: "Shahhosseini"
+        given-names: "Vahid"
+    journal: "Journal of Computing in Civil Engineering"
+    year: 2026
+    volume: 40
+    issue: 3
+    doi: "10.1061/JCCEE5.CPENG-7187"
+  - type: article
+    title: "Fully Automated Pavement Crack Quantification and PCI Estimation via a Digital Twin-Ready Vision-Based Deep Learning Pipeline"
+    authors:
+      - family-names: "Talaghat"
+        given-names: "Mohammad Amin"
+      - family-names: "Golroo"
+        given-names: "Amir"
+      - family-names: "Shahhosseini"
+        given-names: "Vahid"
+      - family-names: "Rasti"
+        given-names: "Mehdi"
+    journal: "Results in Engineering"
+    year: 2026
+    doi: "10.1016/j.rineng.2026.111659"
+  - type: article
+    title: "Development of a Management System to Improve the Energy Efficiency of Public Buildings by Integrating IoT and BIM"
+    authors:
+      - family-names: "Saghatforoush"
+        given-names: "Ehsan"
+      - family-names: "Abbasianjahromi"
+        given-names: "Hamidreza"
+      - family-names: "Talaghat"
+        given-names: "Mohammad Amin"
+      - family-names: "Kahvandi"
+        given-names: "Zahra"
+    journal: "Lean Construction Journal"
+    year: 2022
+    doi: "10.60164/54i5b7h5h"

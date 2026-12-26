@@ -2,7 +2,7 @@
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--1245--4689-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-1245-4689)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-112%20citations%20%7C%20h--index%205-4285F4?logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=QW77YRoAAAAJ&hl=en)
-[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-blue)](https://zenodo.org/) <!-- Replace after Zenodo-GitHub release -->
+[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25659481-blue)](https://doi.org/10.5281/zenodo.25659481)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
 Public companion repository maintained by **Dr. Mohammad Amin Talaghat** (Ph.D., Amirkabir University of Technology; Research Assistant, University of Oulu — DigiPave) for reusable reporting checklists, architecture references, citation metadata, and SEO/identity assets.
@@ -39,4 +39,4 @@ Use GitHub's **"Cite this repository"** button (powered by `CITATION.cff`), or l
 
 1. Create a public GitHub repository (e.g., `atalaghat/pavement-dt-open-hub`) and upload this folder's contents **except** `outreach_emails_drafts.md` (keep drafts private/local!).
 2. Connect the repository to [Zenodo](https://zenodo.org/) and publish release `v1.0.0` to mint a permanent DOI.
-3. Replace `10.5281/zenodo.XXXXXXX` in `README.md` with the minted Zenodo DOI.
+3. Replace `10.5281/zenodo.25659481` in `README.md` with the minted Zenodo DOI.
